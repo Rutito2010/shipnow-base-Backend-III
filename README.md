@@ -6,8 +6,6 @@ API base para el ejercicio de refactorizacion a arquitectura por capas.
 
 ```bash
 npm install
-cp .env.example .env
-# Editar .env con tu configuracion
 npm run dev
 ```
 
